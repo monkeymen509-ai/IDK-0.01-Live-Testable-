@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cya.Hoe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background video container -->
+  <div id="video-container">
+    <video id="bg-video" autoplay loop muted playsinline></video>
+  </div>
+
+  <!-- Audio controls -->
+  <div id="audio-controls">
+    <button id="start-audio">🔊 Start Music</button>
+    <label for="volume-slider">Volume</label>
+    <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="0.5" />
+  </div>
+
+  <!-- Header -->
+  <header>
+    <h1>Cya.Hoe</h1>
+    <p>Meet the crew. Follow the vibes.</p>
+    <input type="text" id="search" placeholder="Search profiles..." />
+  </header>
+
+  <!-- Video Library -->
+  <section id="video-library">
+    <h2>🎬 Video Library</h2>
+    <ul id="video-list"></ul>
+    <p id="now-playing"></p>
+  </section>
+
+  <!-- Profiles -->
+  <section id="profiles"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
